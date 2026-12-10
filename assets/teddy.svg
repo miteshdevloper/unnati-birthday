@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" aria-label="Pink teddy bear holding a heart">
+  <defs><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="15" stdDeviation="14" flood-color="#8d3269" flood-opacity=".23"/></filter></defs>
+  <g filter="url(#shadow)" stroke="#8f456d" stroke-width="5" stroke-linejoin="round">
+    <ellipse cx="101" cy="93" rx="45" ry="48" fill="#e89aba"/><ellipse cx="298" cy="93" rx="45" ry="48" fill="#e89aba"/>
+    <ellipse cx="101" cy="94" rx="21" ry="23" fill="#f9c6d9" stroke="none"/><ellipse cx="298" cy="94" rx="21" ry="23" fill="#f9c6d9" stroke="none"/>
+    <ellipse cx="200" cy="295" rx="119" ry="116" fill="#efacc8"/>
+    <ellipse cx="88" cy="295" rx="34" ry="61" fill="#efacc8" transform="rotate(19 88 295)"/>
+    <ellipse cx="312" cy="295" rx="34" ry="61" fill="#efacc8" transform="rotate(-19 312 295)"/>
+    <ellipse cx="123" cy="380" rx="54" ry="32" fill="#efacc8" transform="rotate(-14 123 380)"/>
+    <ellipse cx="277" cy="380" rx="54" ry="32" fill="#efacc8" transform="rotate(14 277 380)"/>
+    <ellipse cx="123" cy="382" rx="25" ry="12" fill="#fbd9e4" stroke="none" transform="rotate(-14 123 382)"/>
+    <ellipse cx="277" cy="382" rx="25" ry="12" fill="#fbd9e4" stroke="none" transform="rotate(14 277 382)"/>
+    <ellipse cx="200" cy="146" rx="131" ry="111" fill="#efacc8"/>
+    <ellipse cx="200" cy="186" rx="63" ry="44" fill="#ffe0e8" stroke="none"/>
+    <ellipse cx="157" cy="147" rx="8" ry="11" fill="#42223d" stroke="none"/><ellipse cx="243" cy="147" rx="8" ry="11" fill="#42223d" stroke="none"/>
+    <circle cx="154" cy="144" r="3" fill="white" stroke="none"/><circle cx="240" cy="144" r="3" fill="white" stroke="none"/>
+    <ellipse cx="115" cy="181" rx="17" ry="9" fill="#eb78a6" stroke="none" opacity=".8"/>
+    <ellipse cx="285" cy="181" rx="17" ry="9" fill="#eb78a6" stroke="none" opacity=".8"/>
+    <path d="M188 178 Q200 169 212 178 Q208 192 200 193 Q192 192 188 178Z" fill="#69334f" stroke="none"/>
+    <path d="M200 192v12m0 0q-13 17-26 0m26 0q13 17 26 0" stroke="#69334f" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M201 309 C139 264 150 224 181 230 C193 231 200 240 201 243 C211 223 243 224 252 248 C263 277 225 301 201 309Z" fill="#ee5797" stroke="#a63971"/>
+  </g>
+  <text x="201" y="272" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="white">FOR UNNATI</text>
+  <path d="M30 125l5-17 5 17 17 5-17 5-5 17-5-17-17-5zm330 120 4-12 4 12 12 4-12 4-4 12-4-12-12-4z" fill="#f3a9cb"/>
+</svg>

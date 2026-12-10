@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160a20">
+  <meta name="description" content="A little midnight surprise for Unnati Chimnani.">
+  <title>For Unnati — A Midnight Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/gsap.min.js" defer></script>
+  <script src="assets/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <section class="gate" id="gate" aria-label="Birthday countdown">
+    <div class="gate-half gate-left" aria-hidden="true"></div>
+    <div class="gate-half gate-right" aria-hidden="true"></div>
+    <div class="gate-content">
+      <div class="gate-top"><span class="mini-star">✳</span> A VERY IMPORTANT TRANSMISSION <span class="mini-star">✳</span></div>
+      <div class="gate-center">
+        <div class="eyebrow"><span class="live-dot"></span> THIS IS NOT A DRILL</div>
+        <p class="gate-pretitle">The universe has an announcement for</p>
+        <h1 class="gate-name">Unnati<span class="dot">.</span></h1>
+        <p class="gate-subtitle">But even the universe has to wait until midnight in India.</p>
+        <div class="timer-label">THE BIG REVEAL IN</div>
+        <div class="countdown" role="timer" aria-label="Time until birthday surprise">
+          <div class="time-box"><strong id="days">00</strong><span>DAYS</span></div>
+          <div class="time-colon">:</div>
+          <div class="time-box"><strong id="hours">00</strong><span>HOURS</span></div>
+          <div class="time-colon">:</div>
+          <div class="time-box"><strong id="minutes">00</strong><span>MINUTES</span></div>
+          <div class="time-colon">:</div>
+          <div class="time-box"><strong id="seconds">00</strong><span>SECONDS</span></div>
+        </div>
+        <p class="gate-hint">Keep this tab open. Something magical happens at 12:00 AM IST. <span aria-hidden="true">✦</span></p>
+      </div>
+      <div class="gate-bottom"><span>TOP SECRET // FOR UNNATI ONLY</span><span id="localClock">00:00:00</span></div>
+    </div>
+  </section>
+
+  <main id="birthday" inert aria-hidden="true">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="wordmark" href="#top">U<span>✳</span>C</a>
+      <span class="nav-middle">THE UNNATI ISSUE <span class="nav-separator">/</span> VOL. 09</span>
+      <button type="button" class="sound-toggle" id="soundToggle" aria-pressed="false" aria-label="Turn sound on"><span class="sound-icon" aria-hidden="true">♪</span> SOUND ON</button>
+    </nav>
+
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-kicker"><span class="pill-dot"></span> IT'S OFFICIALLY YOUR DAY <span class="kicker-line"></span> 00:00 AM</div>
+        <p class="hero-overline">TO THE GIRL WHO MAKES EVERYTHING MORE INTERESTING</p>
+        <h1 class="hero-title">
+          <span class="title-line">HAPPY</span>
+          <span class="title-line title-birthday">BIRTHDAY<span class="title-spark">✳</span></span>
+          <span class="title-line title-name">UNNATI<span class="period">.</span></span>
+        </h1>
+        <div class="hero-footer">
+          <p>Chimnani, obviously.<br>Who else could this be about?</p>
+          <a class="round-arrow" href="#the-lore" aria-label="Scroll to the lore">↓</a>
+          <span class="hero-side-note">SCROLL TO MEET THE MAIN CHARACTER&nbsp; ↘</span>
+        </div>
+      </div>
+      <div class="hero-photo"><img src="assets/unnati-1.jpg" alt="Unnati smiling outside in a black outfit" fetchpriority="high"><span class="photo-caption">THE BIRTHDAY GIRL HERSELF ♡</span><span class="photo-tape" aria-hidden="true"></span></div>
+      <div class="hero-photo-mini"><img src="assets/unnati-3.jpg" alt="Unnati smiling and flashing a peace sign at a night event"><span>VERY MUCH THE MOMENT ✳</span></div>
+      <div class="hero-doodle hero-doodle-heart" aria-hidden="true">♡</div>
+      <div class="hero-doodle hero-doodle-spark" aria-hidden="true">✧</div>
+      <div class="hero-sticker sticker-one" aria-hidden="true">100%<br>BADDIE</div>
+      <div class="hero-sticker sticker-two" aria-hidden="true">the<br>moment<br>✦</div>
+    </section>
+
+    <div class="marquee" aria-label="Today's headline: It is Unnati's birthday"><div class="marquee-track" aria-hidden="true">
+      <span>BREAKING NEWS ✳ IT'S UNNATI'S BIRTHDAY ✳ THE WORLD IS A BETTER PLACE ✳</span>
+      <span>BREAKING NEWS ✳ IT'S UNNATI'S BIRTHDAY ✳ THE WORLD IS A BETTER PLACE ✳</span>
+    </div></div>
+
+    <section class="lore section-shell" id="the-lore">
+      <div class="section-topline"><span>01 / THE LORE</span><span>AN EXTREMELY SCIENTIFIC PROFILE</span></div>
+      <div class="lore-heading"><p class="section-eyebrow">A LITTLE ABOUT THE ICON HERSELF</p><h2>Not just a person.<br><em>A whole phenomenon.</em></h2></div>
+      <div class="trait-grid">
+        <article class="trait trait-pink"><span class="trait-index">01 — THE INTEL</span><div class="trait-symbol" aria-hidden="true">✳</div><div><h3>The gossip<br>hotline.</h3><p>Somehow knows everything before everyone. Sources? Classified. Accuracy? Unreasonably high.</p></div><span class="trait-tag">ALWAYS IN THE KNOW ↗</span></article>
+        <article class="trait trait-cream"><span class="trait-index">02 — THE CONNECTIONS</span><div class="trait-symbol" aria-hidden="true">↗</div><div><h3>Everyone knows<br>Unnati.</h3><p>The networking queen. Could make friends with literally anyone in the room.</p></div><span class="trait-tag">SOCIAL BUTTERFLY ENERGY ↗</span></article>
+        <article class="trait trait-lilac"><span class="trait-index">03 — THE MIC</span><div class="trait-symbol" aria-hidden="true">“</div><div><h3>Born to<br>speak up.</h3><p>Wonderful speaker, effortless storyteller, and somehow always has the perfect thing to say.</p></div><span class="trait-tag">MIC DROP MOMENTS ↗</span></article>
+        <article class="trait trait-dark"><span class="trait-index">04 — THE REAL DEAL</span><div class="trait-symbol" aria-hidden="true">♡</div><div><h3>Heart of<br>actual gold.</h3><p>Wholesome through and through. The kind of person who makes an ordinary day feel special.</p></div><span class="trait-tag">CERTIFIED GOOD HUMAN ↗</span></article>
+      </div>
+    </section>
+
+    <section class="quote-band"><span class="quote-star" aria-hidden="true">✳</span><p>GIRLHOOD, GOSSIP &amp; <em>GREATNESS.</em></p><span class="quote-star" aria-hidden="true">✳</span></section>
+
+    <section class="photo-feature section-shell">
+      <div class="section-topline"><span>02 / THE COVER GIRL</span><span>CAMERA ROLL FAVOURITES</span></div>
+      <div class="photo-feature-grid">
+        <div class="feature-photo"><img src="assets/unnati-2.jpg" alt="Unnati posing playfully outside in a light patterned outfit" loading="lazy"><span>SPOTTED: THE MAIN CHARACTER ✳</span></div>
+        <div class="feature-copy"><span class="section-eyebrow">NOT TO BE DRAMATIC, BUT...</span><h2>She's kind of<br><em>everything.</em></h2><p>The smile. The confidence. The conversation. The good heart. The way she walks into a room and suddenly it's a little more fun to be there.</p><div class="feature-scribble" aria-hidden="true">♡</div><span class="feature-footer">A LITTLE APPRECIATION POST FOR OUR FAVOURITE GIRL ↗</span></div>
+      </div>
+    </section>
+
+    <section class="dossier section-shell" id="classified">
+      <div class="section-topline"><span>03 / THE DOSSIER</span><span>HIGHLY CONFIDENTIAL, OBVIOUSLY</span></div>
+      <div class="dossier-layout">
+        <div class="dossier-intro"><span class="section-eyebrow">FILE NO. U-0001</span><h2>The official<br><em>Unnati files.</em></h2><p>We did the research. The findings were undeniable.</p><div class="stamp" aria-hidden="true">CERTIFIED<br>BADDIE<br>✳</div></div>
+        <div class="dossier-list">
+          <div class="dossier-row"><span>01</span><strong>Popularity status</strong><span>IT GIRL STATUS</span></div>
+          <div class="dossier-row"><span>02</span><strong>Conversation skills</strong><span>LEGENDARY</span></div>
+          <div class="dossier-row"><span>03</span><strong>Gossip radar</strong><span>ALWAYS ON</span></div>
+          <div class="dossier-row"><span>04</span><strong>Wholesomeness level</strong><span>OFF THE CHARTS</span></div>
+          <div class="dossier-row"><span>05</span><strong>Overall verdict</strong><span>ONE OF ONE ✳</span></div>
+          <p class="dossier-note">Psst... the little star in the logo might be hiding something. Just saying.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gift-section section-shell" id="gift">
+      <div class="section-topline"><span>04 / A LITTLE SOMETHING</span><span>THIS ONE'S FOR YOU ♡</span></div>
+      <div class="gift-layout">
+        <div class="gift-copy"><p class="section-eyebrow">WAIT — THERE'S MORE</p><h2>You've got<br><em>a present.</em></h2><p>Because a girl like you deserves a little extra surprise. Go on, open it.</p><button class="button-primary gift-button" type="button" id="openGift" aria-expanded="false" aria-controls="giftSurprise">OPEN YOUR PRESENT <span aria-hidden="true">↗</span></button></div>
+        <div class="gift-stage">
+          <div class="gift-shine" aria-hidden="true">✳</div>
+          <div class="gift-box" aria-hidden="true"><div class="gift-lid"><div class="gift-bow bow-left"></div><div class="gift-bow bow-right"></div><div class="gift-lid-top"></div><div class="gift-lid-ribbon"></div></div><div class="gift-base"><div class="gift-ribbon"></div><div class="gift-heart">♡</div></div></div>
+          <span class="gift-stage-note">A TINY BOX. A LOT OF LOVE.</span>
+        </div>
+      </div>
+      <div id="giftSurprise" class="gift-surprise" hidden tabindex="-1"><div class="teddy-card"><span class="teddy-card-kicker">THE UNBOXING REVEAL ✳</span><img src="assets/teddy.svg" alt="A little pink teddy bear holding a heart that says for Unnati"><div class="teddy-card-copy"><h3>Meet your birthday<br>teddy, Unnati!</h3><p>Small bear. Big hug. A little reminder that you're loved more than you know.</p><span>♡ SENDING YOU THE BIGGEST VIRTUAL HUG ♡</span></div></div></div>
+    </section>
+
+    <section class="letter-section section-shell" id="letter">
+      <div class="section-topline"><span>05 / A NOTE FOR YOU</span><span>OPEN WHEN READY</span></div>
+      <div class="letter-wrap"><div class="letter-copy"><p class="section-eyebrow">SOME THINGS ARE BETTER SAID OUT LOUD</p><h2>Okay, but<br><em>seriously.</em></h2><p>There's a little message waiting with your name on it.</p><button class="button-primary" id="openLetter" type="button" aria-expanded="false" aria-controls="letterMessage">OPEN YOUR LETTER <span aria-hidden="true">↗</span></button></div>
+        <div class="envelope-stage"><div class="envelope" id="envelope" aria-hidden="true"><div class="envelope-back"></div><div class="envelope-paper"><span>FOR UNNATI</span><span>WITH ALL THE LOVE ♡</span></div><div class="envelope-flap"></div><div class="envelope-front"></div><div class="envelope-seal">✳</div></div></div>
+      </div>
+      <div class="letter-message" id="letterMessage" hidden><div class="letter-message-inner"><button class="close-letter" id="closeLetter" type="button" aria-label="Close letter">×</button><span class="letter-date">TO: UNNATI CHIMNANI · FROM: SOMEONE WHO THINKS YOU'RE PRETTY GREAT</span><h3>Dear Unnati,</h3><p>Happy birthday to my favourite junior from 9th class. You're the person who always knows what's going on, knows seemingly everyone, and can make a whole room listen when you speak. But what makes you genuinely special is how wholesome you are underneath all that main-character energy.</p><p>Keep being wonderfully, unapologetically you. The world is more fun, more interesting, and a little brighter with you in it. I hope this year brings you every bit of happiness you deserve — and maybe some really good gossip too.</p><p class="letter-signoff">Your biggest fan,<br><span>someone who had to make you a whole website ♡</span></p></div></div>
+    </section>
+
+    <section class="final-section"><div class="final-orbit orbit-one" aria-hidden="true"></div><div class="final-orbit orbit-two" aria-hidden="true"></div><span class="section-eyebrow">ONE MORE TIME, LOUDER</span><h2>THIS YEAR<br>LOOKS <em>GOOD</em><br>ON YOU.</h2><p>Happy birthday, Unnati. Stay iconic, stay kind, stay you.</p><button id="replayConfetti" type="button" class="button-primary button-light">MAKE IT RAIN CONFETTI <span aria-hidden="true">✳</span></button><span class="final-small">MADE WITH LOTS OF LOVE &amp; A LITTLE TOO MUCH DRAMA</span></section>
+    <footer><span>© THE UNNATI ISSUE</span><span>DESIGNED FOR ONE PERSON ONLY ✳</span><a href="#top">BACK TO THE TOP ↑</a></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+</body>
+</html>
